@@ -54,7 +54,7 @@ Windows SmartScreen may warn that the app is unrecognized, because the exe is no
 
 SHA-256 of v2026.11.16.1: `42e4b7bbfd60eedaa3e09873bbe69a05cb9a2ba02bd787dde6cee0235f9ceb0e` ([VirusTotal scan](https://www.virustotal.com/gui/file/42e4b7bbfd60eedaa3e09873bbe69a05cb9a2ba02bd787dde6cee0235f9ceb0e))
 
-A few antivirus engines flag the exe with generic machine-learning detections, which is common for new, unsigned apps. Microsoft Defender flagged it at first and cleared it after we reported it. The full source is in this repo if you want to check it yourself.
+A few antivirus engines flag the exe with generic machine-learning detections, which is common for new, unsigned apps. Microsoft Defender flagged it at first, and Microsoft's engine on VirusTotal now shows it clean. The full source is in this repo if you want to check it yourself.
 
 ## Connecting your AI assistant
 
