@@ -4,6 +4,10 @@ ShisaPoint is a free Windows app that puts a see-through frame on your screen so
 
 ![The ShisaPoint frame around a document, with numbered markup boxes and a suggestion panel](docs/shot_frame_follow.png)
 
+[![Watch the one-minute demo](docs/demo_poster.jpg)](https://shisapoint.com/video/demo_clip.mp4)
+
+[Watch the one-minute demo clip](https://shisapoint.com/video/demo_clip.mp4)
+
 ## What it does
 
 - **The frame.** A see-through, always-on-top frame you can move and resize. When it is locked, clicks pass through it. You can capture a region, a whole monitor, or a window you pick.
@@ -47,6 +51,10 @@ Download the exe from the [Releases page](https://github.com/ShisaPoint/ShisaPoi
 It runs on Windows 10 and 11. Put `ShisaPoint.exe` in a folder of its own. On first run it writes `config.json` next to the exe, and it saves snapshots under `%USERPROFILE%\ShisaPoint\snapshots`. The log is `%USERPROFILE%\ShisaPoint\shisapoint.log`.
 
 Windows SmartScreen may warn that the app is unrecognized, because the exe is not code-signed yet. If you trust the download, choose More info, then Run anyway. Our first tip goal is a code-signing certificate, so that warning goes away.
+
+SHA-256 of v2026.11.16.1: `42e4b7bbfd60eedaa3e09873bbe69a05cb9a2ba02bd787dde6cee0235f9ceb0e` ([VirusTotal scan](https://www.virustotal.com/gui/file/42e4b7bbfd60eedaa3e09873bbe69a05cb9a2ba02bd787dde6cee0235f9ceb0e))
+
+A few antivirus engines flag the exe with generic machine-learning detections, which is common for new, unsigned apps. Microsoft Defender flagged it at first and cleared it after we reported it. The full source is in this repo if you want to check it yourself.
 
 ## Connecting your AI assistant
 
