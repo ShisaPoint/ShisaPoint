@@ -60,6 +60,8 @@ A few antivirus engines flag the exe with generic machine-learning detections, w
 
 You need an assistant that can read files on your PC and receive a webhook (for example Grok Bot). Without one, ShisaPoint still works as a timed region snapshot tool.
 
+**Easiest way:** add the free [ShisaPoint Companion](https://x.ai/bot/oG1xWpgUy_Z64murOISZ7) Grok Bot template. On its first chat it connects your PC, installs ShisaPoint (after asking you), sets up the Follow me webhook, and lets you pick a mode: proofread as you type, quick tips, or fact-checking posts as you scroll. The manual steps are below.
+
 1. In the app, open Follow me, then Webhook URL, and paste the webhook your assistant gives you. Leave it blank to turn the webhook off.
 2. Optionally set Follow me, Webhook key. If set, it is sent as `Authorization: Bearer <key>`.
 
